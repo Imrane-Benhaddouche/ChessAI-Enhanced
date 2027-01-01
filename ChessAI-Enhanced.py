@@ -1,3 +1,4 @@
+import os
 import pygame
 import sys
 import copy
@@ -19,10 +20,11 @@ CYAN = (43,255,255,0.5)
 ROUGE = (255, 0, 0)
 # Chargement des images des pièces
 PIECES = {}
+DOSSIER_PIECES = os.path.join(os.path.dirname(os.path.abspath(__file__)), "Chess Pieces (PNG)")
 for couleur in ['b', 'n']:
     for piece in ['R', 'D', 'T', 'F', 'C', 'P']:
         PIECES[f"{couleur}{piece}"] = pygame.transform.scale(
-            pygame.image.load(f"pieces/{couleur}{piece}.png"),
+            pygame.image.load(os.path.join(DOSSIER_PIECES, f"{couleur}{piece}.png")),
             (TAILLE_CASE, TAILLE_CASE)
         )
 class Piece:

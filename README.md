@@ -12,4 +12,16 @@ ChessAI-Enhanced is a Python chess game built with Pygame. It features modular d
 ## Installation
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/yourusername/ChessAI-Enhanced.git
+   git clone https://github.com/Imrane-Benhaddouche/ChessAI-Enhanced.git
+   cd ChessAI-Enhanced
+   ```
+2. **Install Pygame:**
+   ```bash
+   pip install pygame
+   ```
+3. **Run the game:**
+   ```bash
+   python ChessAI-Enhanced.py
+   ```
+
+You can also play against this AI in the browser: https://imrane-benhaddouche.github.io/#play
